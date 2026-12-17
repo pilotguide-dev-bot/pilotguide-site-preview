@@ -3,9 +3,15 @@
 Static HTML/CSS/JS. No build step, no frameworks, no trackers, no cookies.
 Open index.html in a browser to preview (double-click works).
 
-Pages: index.html (home), about.html, support.html (contact), privacy.html, terms.html, app.html (redirects to the App Store), 404.html
-Assets: assets/site.css, assets/site.js, assets/fonts (Inter, Space Grotesk, JetBrains Mono, OFL, subset), assets/img (logo and shield from /workspace/brand-logos; briefing, airport and feed screens from /workspace/pg-screenshots; dashboard and profile screens cropped from the public App Store listing screenshots; official App Store badge from developer.apple.com; og-share.png share image)
-Screenshots: screenshots-draft/
+Pages: index.html (home), tools.html (METAR decoder, flight categories, crosswind calculator), about.html, support.html (contact), privacy.html, terms.html, app.html (redirects to the App Store), 404.html
+Assets: assets/site.css, assets/site.js, assets/fonts (Inter, Space Grotesk, JetBrains Mono, OFL, subset), assets/img (PilotGuide+ logo and shield; briefing, airport and feed screens captured from the app; dashboard, profile and active trip screens cropped from the public App Store listing screenshots; official App Store badge from developer.apple.com; og-share.png share image)
+
+Changes Dec 17, 2026:
+- METAR decoder, "VFR or IFR?" and crosswind calculator moved from the homepage to tools.html. The route planner stays on the homepage, with a "More pilot tools" link under it.
+- "Pilot tools" link added to the footer on every page.
+- Homepage screenshots deduplicated: hero back phone now shows the KAPA airport overview (screen-airport.webp), and the Plan section shows the active trip with its live map (screen-trip.webp, from the App Store listing).
+- app.html robots meta set to noindex,nofollow.
+- Internal file paths removed from this README.
 
 Changes Dec 16, 2026:
 - "Fly. Post. Connect." now shows the community feed (screen-feed.webp).

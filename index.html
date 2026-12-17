@@ -54,7 +54,7 @@
 <div class="hero-meta"><span>Free to download</span><a href="#planner">Try the route planner first &darr;</a></div>
 </div>
 <div class="devices" aria-label="PilotGuide+ app screens">
-<div class="phone back"><div class="screen"><img src="assets/img/screen-briefing.webp" alt="Briefing screen showing decoded departure weather for a trip from KAPA to KASE" width="600" height="1301" loading="lazy" decoding="async"></div></div>
+<div class="phone back"><div class="screen"><img src="assets/img/screen-airport.webp" alt="KAPA Centennial airport overview with weather, runways and recent NOTAMs" width="600" height="1301" loading="lazy" decoding="async"></div></div>
 <div class="phone front"><div class="screen"><img src="assets/img/screen-dashboard.webp" alt="Planning dashboard with an active trip, home base conditions, quick actions and upcoming flights" width="600" height="1301" loading="eager" decoding="async"></div></div>
 <div class="chip-float a"><span class="dot" style="background:var(--vfr)"></span><span>Departure &middot; <b>VFR</b> &middot; Good</span></div>
 <div class="chip-float b"><svg style="width:16px;height:16px;color:var(--cyan)" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6zM14 3v6h6M8 13h8M8 17h5"/></svg><span>METAR &amp; TAF, <b>decoded</b></span></div>
@@ -79,7 +79,7 @@
 <div><span class="eyebrow">01 &middot; Plan</span><h2>Plan the trip. Carry it through the flight.</h2>
 <p class="lede">Set your aircraft, route and date and PilotGuide+ turns them into an active trip, with a live map that follows you in flight and conditions at your home base waiting on the dashboard.</p>
 <ul class="f-list"><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h8a3 3 0 0 0 0-6H8a3 3 0 0 1 0-6h8"/></svg></span><div><b>One active trip</b><span>A trip follows you from planning to landing, and you can edit it any time.</span></div></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></span><div><b>Your aircraft and airports</b><span>Save the tail numbers you fly and the airports you visit for one-tap access.</span></div></li><li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><div><b>Flights detected for you</b><span>Upcoming flights are picked up from your aircraft alerts, so the dashboard is ready before you are.</span></div></li></ul></div>
-<div class="f-media"><div class="phone "><div class="screen"><img src="assets/img/screen-dashboard.webp" alt="Planning dashboard" width="600" height="1301" loading="lazy" decoding="async"></div></div></div>
+<div class="f-media"><div class="phone "><div class="screen"><img src="assets/img/screen-trip.webp" alt="Edit Active Trip with the route from KLIT to KGYY on the live map and the flight route details" width="600" height="1301" loading="lazy" decoding="async"></div></div></div>
 </div>
 
 <div class="feature flip rv" id="briefings">
@@ -119,42 +119,7 @@
 <div class="pl-map"><svg id="pl-svg" viewBox="0 0 600 340" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the selected route"></svg>
 <div class="pl-legend"><span class="tag" id="pl-tag">KLIT &rarr; KHOU</span><span class="tag">Great-circle route &middot; illustration</span></div></div>
 </div>
-</div></section>
-
-<section id="learn" style="padding-top:40px"><div class="wrap">
-<div class="sec-head rv"><span class="eyebrow">METAR decoder</span><h2>Read a METAR in two minutes.</h2><p class="lede">PilotGuide+ turns coded weather into plain language for you. Here is what the raw report says, one piece at a time.</p></div>
-<div class="gs rv">
-<div class="card">
-<span class="eyebrow" style="color:var(--dim)">Sample report &middot; tap any group</span>
-<div class="metar" id="metar" role="group" aria-label="METAR groups"></div>
-<div class="decode" aria-live="polite"><span class="k" id="dc-k"></span><h3 id="dc-h"></h3><p id="dc-p"></p><p id="dc-t"></p></div>
-<div class="gs-nav"><button class="btn btn-ghost" id="dc-prev" type="button">&larr; Back</button><span id="dc-n"></span><button class="btn btn-ghost" id="dc-next" type="button">Next &rarr;</button></div>
-<p class="disc" style="margin-top:18px">Put together: a VFR day at Dallas/Fort Worth. South wind gusting to 20 knots, good visibility and a high ceiling. Sample report for learning only. It is not current weather. Always get an official briefing before flight.</p>
-<h3 style="margin-top:28px">VFR or IFR?</h3><p style="color:var(--muted);font-size:.92rem;margin-top:6px">Flight category comes from two numbers: the ceiling and the visibility. Whichever is worse decides it.</p><div class="cats">
-<div><b style="color:var(--vfr)">VFR</b><p>Ceiling above 3,000 ft and visibility above 5 miles.</p></div>
-<div><b style="color:var(--mvfr)">MVFR</b><p>Ceiling 1,000 to 3,000 ft and/or visibility 3 to 5 miles.</p></div>
-<div><b style="color:var(--ifr)">IFR</b><p>Ceiling 500 to below 1,000 ft and/or visibility 1 to below 3 miles.</p></div>
-<div><b style="color:var(--lifr)">LIFR</b><p>Ceiling below 500 ft and/or visibility below 1 mile.</p></div>
-</div><p class="disc" style="margin-top:12px">These are weather reporting categories. They are not the legal VFR weather minimums in 14 CFR 91.155.</p>
-</div>
-<div class="card xw">
-<h3>How much crosswind is that?</h3>
-<p style="color:var(--muted);font-size:.92rem">Take the wind from the sample report, 180 at 12, and land on runway 13.</p>
-<div class="dial"><svg viewBox="0 0 180 180" aria-hidden="true">
-<circle cx="90" cy="90" r="84" fill="#070E2B" stroke="rgba(140,170,255,.2)"/>
-<g font-family="JetBrains Mono" font-size="9" fill="#6C789C" text-anchor="middle"><text x="90" y="16">N</text><text x="170" y="93">E</text><text x="90" y="172">S</text><text x="11" y="93">W</text></g>
-<g id="xw-runway"><rect x="80" y="30" width="20" height="120" rx="3" fill="#1A2550" stroke="rgba(255,255,255,.25)"/><line x1="90" y1="40" x2="90" y2="140" stroke="#fff" stroke-dasharray="6 6" stroke-opacity=".6"/><text id="xw-num" x="90" y="146" fill="#fff" font-family="JetBrains Mono" font-size="9" text-anchor="middle" transform="rotate(180 90 143)">13</text></g>
-<g id="xw-arrow"><line x1="90" y1="8" x2="90" y2="44" stroke="#25BDF2" stroke-width="3"/><path d="M82 36 90 48 98 36z" fill="#25BDF2"/></g>
-</svg></div>
-<label><span>Runway <output id="xw-rwy-o"></output></span><input id="xw-rwy" type="range" min="1" max="36" value="13"></label>
-<label><span>Wind from <output id="xw-dir-o"></output></span><input id="xw-dir" type="range" min="0" max="350" step="10" value="180"></label>
-<label><span>Wind speed <output id="xw-spd-o"></output></span><input id="xw-spd" type="range" min="0" max="40" value="12"></label>
-<div class="xw-out"><div><small>Crosswind</small><strong id="xw-c"></strong></div><div><small>Along the runway</small><strong id="xw-h"></strong></div></div>
-<p class="disc">Runway numbers are magnetic. METAR and TAF winds are true; winds from the tower or ATIS are magnetic. Check your aircraft's demonstrated crosswind in the POH.</p>
-</div>
-</div>
-
-<p class="disc" style="margin-top:0;display:none">Flight categories are weather reporting categories. They are not the legal VFR weather minimums in 14 CFR 91.155.</p>
+<p style="margin-top:22px;text-align:center"><a href="tools.html">More pilot tools: METAR decoder &amp; crosswind calculator &rarr;</a></p>
 </div></section>
 
 <section id="plans" style="padding-top:40px"><div class="wrap">
@@ -193,7 +158,7 @@
 <footer class="ftr"><div class="wrap">
 <div class="cols">
 <div><a class="brand" href="index.html"><img src="assets/img/shield-64.png" width="30" height="33" alt=""><span>PilotGuide<b>+</b></span></a><p style="margin-top:14px;max-width:32ch">One app for planning, briefing, logging and sharing every flight. For iPhone and iPad.</p></div>
-<div><h4>App</h4><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#briefings">Briefings</a></li><li><a href="index.html#planner">Route planner</a></li><li><a href="index.html#plans">Plans</a></li></ul></div>
+<div><h4>App</h4><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#briefings">Briefings</a></li><li><a href="index.html#planner">Route planner</a></li><li><a href="index.html#plans">Plans</a></li><li><a href="tools.html">Pilot tools</a></li></ul></div>
 <div><h4>Help</h4><ul><li><a href="about.html">About</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="support.html">Contact support</a></li><li><a href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener">App Store</a></li></ul></div>
 <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of service</a></li></ul></div>
 </div>

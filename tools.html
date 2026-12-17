@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pilot tools · PilotGuide+</title>
+<meta name="description" content="Free pilot tools from PilotGuide+: decode a sample METAR, see how flight categories work, and calculate crosswind and headwind.">
+<meta name="theme-color" content="#03071D">
+<meta name="robots" content="noindex,nofollow"><!-- DRAFT: remove before launch -->
+<meta property="og:title" content="Pilot tools · PilotGuide+">
+<meta property="og:description" content="Free pilot tools from PilotGuide+: decode a sample METAR, see how flight categories work, and calculate crosswind and headwind.">
+<meta property="og:image" content="assets/img/og-share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="PilotGuide+ with the briefing and planning dashboard screens">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="assets/img/og-share.png">
+<meta name="apple-itunes-app" content="app-id=6794328164">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/shield-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr"><div class="wrap">
+<a class="brand" href="index.html" aria-label="PilotGuide+ home"><img src="assets/img/shield-64.png" width="30" height="33" alt=""><span>PilotGuide<b>+</b></span></a>
+<nav class="nav" id="nav" aria-label="Main">
+<a href="index.html#features">Features</a><a href="index.html#briefings">Briefings</a><a href="index.html#planner">Route planner</a><a href="index.html#plans">Plans</a><a href="index.html#faq">FAQ</a>
+</nav>
+<a class="btn btn-primary" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener">Get the app</a>
+<button class="menu-btn" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<main id="main">
+<div class="page-hero"><div class="wrap"><span class="eyebrow">Pilot tools</span><h1>Quick tools for the flight bag.</h1><p class="lede">Decode a sample METAR, see how VFR, MVFR, IFR and LIFR are decided, and work out the crosswind on any runway. For learning only, not for flight planning.</p><p style="margin-top:18px"><a href="index.html#planner">&larr; Back to the route planner</a></p></div></div>
+
+<section id="learn" style="padding-top:40px"><div class="wrap">
+<div class="sec-head rv"><span class="eyebrow">METAR decoder</span><h2>Read a METAR in two minutes.</h2><p class="lede">PilotGuide+ turns coded weather into plain language for you. Here is what the raw report says, one piece at a time.</p></div>
+<div class="gs rv">
+<div class="card">
+<span class="eyebrow" style="color:var(--dim)">Sample report &middot; tap any group</span>
+<div class="metar" id="metar" role="group" aria-label="METAR groups"></div>
+<div class="decode" aria-live="polite"><span class="k" id="dc-k"></span><h3 id="dc-h"></h3><p id="dc-p"></p><p id="dc-t"></p></div>
+<div class="gs-nav"><button class="btn btn-ghost" id="dc-prev" type="button">&larr; Back</button><span id="dc-n"></span><button class="btn btn-ghost" id="dc-next" type="button">Next &rarr;</button></div>
+<p class="disc" style="margin-top:18px">Put together: a VFR day at Dallas/Fort Worth. South wind gusting to 20 knots, good visibility and a high ceiling. Sample report for learning only. It is not current weather. Always get an official briefing before flight.</p>
+<h3 style="margin-top:28px">VFR or IFR?</h3><p style="color:var(--muted);font-size:.92rem;margin-top:6px">Flight category comes from two numbers: the ceiling and the visibility. Whichever is worse decides it.</p><div class="cats">
+<div><b style="color:var(--vfr)">VFR</b><p>Ceiling above 3,000 ft and visibility above 5 miles.</p></div>
+<div><b style="color:var(--mvfr)">MVFR</b><p>Ceiling 1,000 to 3,000 ft and/or visibility 3 to 5 miles.</p></div>
+<div><b style="color:var(--ifr)">IFR</b><p>Ceiling 500 to below 1,000 ft and/or visibility 1 to below 3 miles.</p></div>
+<div><b style="color:var(--lifr)">LIFR</b><p>Ceiling below 500 ft and/or visibility below 1 mile.</p></div>
+</div><p class="disc" style="margin-top:12px">These are weather reporting categories. They are not the legal VFR weather minimums in 14 CFR 91.155.</p>
+</div>
+<div class="card xw">
+<h3>How much crosswind is that?</h3>
+<p style="color:var(--muted);font-size:.92rem">Take the wind from the sample report, 180 at 12, and land on runway 13.</p>
+<div class="dial"><svg viewBox="0 0 180 180" aria-hidden="true">
+<circle cx="90" cy="90" r="84" fill="#070E2B" stroke="rgba(140,170,255,.2)"/>
+<g font-family="JetBrains Mono" font-size="9" fill="#6C789C" text-anchor="middle"><text x="90" y="16">N</text><text x="170" y="93">E</text><text x="90" y="172">S</text><text x="11" y="93">W</text></g>
+<g id="xw-runway"><rect x="80" y="30" width="20" height="120" rx="3" fill="#1A2550" stroke="rgba(255,255,255,.25)"/><line x1="90" y1="40" x2="90" y2="140" stroke="#fff" stroke-dasharray="6 6" stroke-opacity=".6"/><text id="xw-num" x="90" y="146" fill="#fff" font-family="JetBrains Mono" font-size="9" text-anchor="middle" transform="rotate(180 90 143)">13</text></g>
+<g id="xw-arrow"><line x1="90" y1="8" x2="90" y2="44" stroke="#25BDF2" stroke-width="3"/><path d="M82 36 90 48 98 36z" fill="#25BDF2"/></g>
+</svg></div>
+<label><span>Runway <output id="xw-rwy-o"></output></span><input id="xw-rwy" type="range" min="1" max="36" value="13"></label>
+<label><span>Wind from <output id="xw-dir-o"></output></span><input id="xw-dir" type="range" min="0" max="350" step="10" value="180"></label>
+<label><span>Wind speed <output id="xw-spd-o"></output></span><input id="xw-spd" type="range" min="0" max="40" value="12"></label>
+<div class="xw-out"><div><small>Crosswind</small><strong id="xw-c"></strong></div><div><small>Along the runway</small><strong id="xw-h"></strong></div></div>
+<p class="disc">Runway numbers are magnetic. METAR and TAF winds are true; winds from the tower or ATIS are magnetic. Check your aircraft's demonstrated crosswind in the POH.</p>
+</div>
+</div>
+
+</div></section>
+</main><footer class="ftr"><div class="wrap">
+<div class="cols">
+<div><a class="brand" href="index.html"><img src="assets/img/shield-64.png" width="30" height="33" alt=""><span>PilotGuide<b>+</b></span></a><p style="margin-top:14px;max-width:32ch">One app for planning, briefing, logging and sharing every flight. For iPhone and iPad.</p></div>
+<div><h4>App</h4><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#briefings">Briefings</a></li><li><a href="index.html#planner">Route planner</a></li><li><a href="index.html#plans">Plans</a></li><li><a href="tools.html">Pilot tools</a></li></ul></div>
+<div><h4>Help</h4><ul><li><a href="about.html">About</a></li><li><a href="index.html#faq">FAQ</a></li><li><a href="support.html">Contact support</a></li><li><a href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener">App Store</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy policy</a></li><li><a href="terms.html">Terms of service</a></li></ul></div>
+</div>
+<div class="legal">
+<p>PilotGuide+ is a supplemental planning aid. It is not a substitute for official weather briefings, NOTAMs, charts or pilot judgment.</p>
+<p>&copy; 2026 Flying Hogs LLC. PilotGuide+ is a product of Flying Hogs LLC. All rights reserved. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</p>
+</div>
+</div></footer>
+<div class="mcta" aria-hidden="true"><div><img src="assets/img/shield-64.png" alt=""><span><b>PilotGuide+</b><small>For iPhone and iPad</small></span></div><a class="btn btn-primary" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener" tabindex="-1">Get the app</a></div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
