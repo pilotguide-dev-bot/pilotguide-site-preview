@@ -43,32 +43,29 @@
 
 <section class="track" id="story" aria-label="PilotGuide+ in five chapters">
   <div class="stage" id="stage">
+    <div class="stars" id="stars" aria-hidden="true"></div>
     <svg class="bd" id="bd" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
-        <linearGradient id="routeGrad" x1="0" x2="1"><stop offset="0" stop-color="#2748c9" stop-opacity=".15"/><stop offset=".5" stop-color="#2748c9" stop-opacity=".85"/><stop offset="1" stop-color="#2748c9" stop-opacity=".35"/></linearGradient>
+        <linearGradient id="routeGrad" x1="0" x2="1"><stop class="rg0" offset="0" stop-opacity=".2"/><stop class="rg1" offset=".5" stop-opacity=".95"/><stop class="rg2" offset="1" stop-opacity=".45"/></linearGradient><filter id="routeGlow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="4"/></filter>
         <radialGradient id="glow"><stop offset="0" stop-color="#2748c9" stop-opacity=".28"/><stop offset="1" stop-color="#2748c9" stop-opacity="0"/></radialGradient>
       </defs>
       <!-- compass -->
       <g id="compass" transform="translate(720 450)">
-        <circle r="372" fill="none" stroke="#111318" stroke-opacity=".07"/>
-        <circle r="330" fill="none" stroke="#111318" stroke-opacity=".05" stroke-dasharray="1 7"/>
-        <g id="compassTicks" stroke="#111318" stroke-opacity=".22"></g>
-        <g id="compassLabels" fill="#111318" fill-opacity=".38" font-size="12" text-anchor="middle"></g>
-        <circle r="250" fill="none" stroke="#2748c9" stroke-opacity=".08"/>
+        <circle class="c-ring" r="372" fill="none"/>
+        <circle class="c-ring2" r="330" fill="none" stroke-dasharray="1 7"/>
+        <g id="compassTicks" class="c-ticks"></g>
+        <g id="compassLabels" class="c-labels" font-size="12" text-anchor="middle"></g>
+        <circle class="c-inner" r="250" fill="none"/>
       </g>
       <!-- altitude/profile curve -->
-      <path id="profileBase" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke="#111318" stroke-opacity=".08" stroke-width="1"/>
-      <path id="profileDraw" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke="#111318" stroke-opacity=".32" stroke-width="1.2"/>
+      <path id="profileBase" class="c-profbase" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke-width="1"/>
+      <path id="profileDraw" class="c-prof" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke-width="1.2"/>
       <!-- great-circle route -->
-      <path id="routeBase" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke="#111318" stroke-opacity=".10" stroke-width="1.2" stroke-dasharray="2 8"/>
+      <path id="routeBase" class="c-routebase" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke-width="1.2" stroke-dasharray="2 8"/>
+      <path id="routeGlowPath" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke-width="7" stroke-linecap="round" filter="url(#routeGlow)"/>
       <path id="routeDraw" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke="url(#routeGrad)" stroke-width="1.8" stroke-linecap="round"/>
       <g id="wpts"></g>
-      <g id="plane" opacity="0"><circle r="16" fill="url(#glow)"/><path d="M0 -7 L1.6 -2 L7 1.5 L7 3 L1.6 1.6 L1.2 5 L3.2 6.4 L3.2 7.4 L0 6.6 L-3.2 7.4 L-3.2 6.4 L-1.2 5 L-1.6 1.6 L-7 3 L-7 1.5 L-1.6 -2 Z" fill="#2748c9"/></g>
-      <!-- telemetry corners -->
-      <g font-size="11" fill="#111318" fill-opacity=".38">
-        <text id="tmHdg" x="48" y="872">HDG 000°</text>
-        <text id="tmLeg" x="1392" y="872" text-anchor="end">LEG 01 / 05</text>
-      </g>
+      <g id="plane" opacity="0"><circle r="16" fill="url(#glow)"/><path class="c-plane" d="M0 -7 L1.6 -2 L7 1.5 L7 3 L1.6 1.6 L1.2 5 L3.2 6.4 L3.2 7.4 L0 6.6 L-3.2 7.4 L-3.2 6.4 L-1.2 5 L-1.6 1.6 L-7 3 L-7 1.5 L-1.6 -2 Z"/></g>
     </svg>
 
     <!-- chapters (desktop) -->
@@ -178,7 +175,17 @@ at 12000 ft.</div>
       <button data-ch="3" aria-label="Chapter 04"><span class="n">04</span><i class="bar"></i></button>
       <button data-ch="4" aria-label="Chapter 05"><span class="n">05</span><i class="bar"></i></button>
     </nav>
-    <div class="stage-meta mono"><span id="metaCh">01 / 05</span><span class="pb"><i id="metaBar"></i></span></div>
+    <div class="hud hud-l mono" aria-hidden="true"><span id="metaCh">01 / 05</span><span class="pb"><i id="metaBar"></i></span></div>
+    <div class="hud hud-r mono" aria-hidden="true"><span id="hudHdg">HDG 000°</span><span class="sep">·</span><span id="hudLeg">LEG 01 / 05</span></div>
+
+    <!-- mobile floating telemetry pills (real details from the app screenshots) -->
+    <div class="m-pills" aria-hidden="true">
+      <div class="m-pill side-r" data-ch="0"><i class="dot"></i><b>KAPA</b><span class="ok">VFR</span><span>240° 5KT</span></div>
+      <div class="m-pill side-l" data-ch="1"><i class="dot"></i><b>KLIT → KGVY</b><span>Active trip</span></div>
+      <div class="m-pill side-r" data-ch="2"><i class="dot"></i><b>17L/35R</b><span>10,001 FT · ASPH</span></div>
+      <div class="m-pill side-l" data-ch="3"><i class="dot"></i><b>Miles · Hours · Airports</b></div>
+      <div class="m-pill side-r" data-ch="4"><i class="dot"></i><b>Following</b><span>·</span><b>For You</b></div>
+    </div>
 
     <!-- reduced-motion fallback -->
     <div class="rm-list">
@@ -198,8 +205,10 @@ at 12000 ft.</div>
   <div class="cta rv">
     <a class="badge" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener"><img src="assets/img/app-store-badge.svg" width="168" height="56" alt="Download on the App Store"></a>
   </div>
+  <div class="cta cta2 rv">
+    <a class="ghost tools-cta" href="tools.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><path d="M12 12l4-3"/></svg><span>Try the pilot tools<small>METAR decoder &amp; crosswind calculator</small></span><span class="arr">→</span></a>
+  </div>
   <div class="links rv">
-    <a href="tools.html">Try the pilot tools →</a>
     <a href="index.html">Compare with the classic homepage →</a>
   </div>
   <p class="note rv">PilotGuide+ is a supplemental planning aid. It is not a substitute for official weather briefings, NOTAMs, charts or pilot judgment. Showcase preview — not the published site.</p>
