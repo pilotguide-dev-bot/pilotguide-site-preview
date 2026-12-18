@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PilotGuide+ · Showcase (scroll preview)</title>
+<meta name="description" content="A scroll-through showcase of PilotGuide+, the all-in-one app for general aviation pilots. Preview only.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f6f4ef">
+<meta name="apple-itunes-app" content="app-id=6794328164">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="assets/img/shield-64.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/screen-dashboard.webp" as="image">
+<link rel="stylesheet" href="assets/showcase.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="top">
+  <a class="brand" href="index.html" aria-label="PilotGuide+ home"><img src="assets/img/shield-64.png" width="26" height="29" alt=""><span>PilotGuide<b>+</b></span></a>
+  <nav aria-label="Main">
+    <a class="lnk" href="index.html"><span class="d-only">Classic draft</span><span class="m-only">Classic</span></a>
+    <a class="lnk tools" href="tools.html">Tools</a>
+    <a class="pill" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9s-1.8-.8-3-.8c-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.2c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.9zM14.1 5.9c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.8-1.3z"/></svg>Download for iOS</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-h">
+  <div class="eyebrow mono">General Aviation · iOS</div>
+  <h1 id="hero-h">Every flight,<br><em>beautifully</em> briefed.</h1>
+  <p class="lede">Plan the trip, read the briefing, log the miles and share the flight. Scroll to fly through PilotGuide+, one chapter at a time.</p>
+  <div class="cta">
+    <a class="pill lg" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener">Download for iOS</a>
+    <a class="ghost" href="#story">Begin the flight ↓</a>
+  </div>
+  <a class="scrollcue" href="#story" aria-label="Scroll to fly through"><span class="mono">Scroll to fly through</span><span class="ln"></span></a>
+  <span class="hero-corner bl">PG+ · Showcase 01—05</span>
+  <span class="hero-corner br">iPhone &amp; iPad</span>
+</section>
+
+<section class="track" id="story" aria-label="PilotGuide+ in five chapters">
+  <div class="stage" id="stage">
+    <svg class="bd" id="bd" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="routeGrad" x1="0" x2="1"><stop offset="0" stop-color="#2748c9" stop-opacity=".15"/><stop offset=".5" stop-color="#2748c9" stop-opacity=".85"/><stop offset="1" stop-color="#2748c9" stop-opacity=".35"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#2748c9" stop-opacity=".28"/><stop offset="1" stop-color="#2748c9" stop-opacity="0"/></radialGradient>
+      </defs>
+      <!-- compass -->
+      <g id="compass" transform="translate(720 450)">
+        <circle r="372" fill="none" stroke="#111318" stroke-opacity=".07"/>
+        <circle r="330" fill="none" stroke="#111318" stroke-opacity=".05" stroke-dasharray="1 7"/>
+        <g id="compassTicks" stroke="#111318" stroke-opacity=".22"></g>
+        <g id="compassLabels" fill="#111318" fill-opacity=".38" font-size="12" text-anchor="middle"></g>
+        <circle r="250" fill="none" stroke="#2748c9" stroke-opacity=".08"/>
+      </g>
+      <!-- altitude/profile curve -->
+      <path id="profileBase" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke="#111318" stroke-opacity=".08" stroke-width="1"/>
+      <path id="profileDraw" d="M-20 820 C 260 820, 330 700, 560 690 S 900 720, 1080 640 S 1320 600, 1460 610" fill="none" stroke="#111318" stroke-opacity=".32" stroke-width="1.2"/>
+      <!-- great-circle route -->
+      <path id="routeBase" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke="#111318" stroke-opacity=".10" stroke-width="1.2" stroke-dasharray="2 8"/>
+      <path id="routeDraw" d="M-40 250 C 300 120, 520 640, 760 560 S 1120 180, 1480 300" fill="none" stroke="url(#routeGrad)" stroke-width="1.8" stroke-linecap="round"/>
+      <g id="wpts"></g>
+      <g id="plane" opacity="0"><circle r="16" fill="url(#glow)"/><path d="M0 -7 L1.6 -2 L7 1.5 L7 3 L1.6 1.6 L1.2 5 L3.2 6.4 L3.2 7.4 L0 6.6 L-3.2 7.4 L-3.2 6.4 L-1.2 5 L-1.6 1.6 L-7 3 L-7 1.5 L-1.6 -2 Z" fill="#2748c9"/></g>
+      <!-- telemetry corners -->
+      <g font-size="11" fill="#111318" fill-opacity=".38">
+        <text id="tmHdg" x="48" y="872">HDG 000°</text>
+        <text id="tmLeg" x="1392" y="872" text-anchor="end">LEG 01 / 05</text>
+      </g>
+    </svg>
+
+    <!-- chapters (desktop) -->
+    <article class="chap L" data-ch="0"><span class="num">01</span><span class="kicker mono">Preflight</span><h2>Preflight, <em>unified.</em></h2><p>Weather, active trips, and recent flights in one calm cockpit view.</p></article>
+    <article class="chap R" data-ch="1"><span class="num">02</span><span class="kicker mono">Plan</span><h2>Plan <em>the leg.</em></h2><p>Route planning, waypoints, and leg details built for how GA pilots actually prep.</p></article>
+    <article class="chap L" data-ch="2"><span class="num">03</span><span class="kicker mono">Brief</span><h2>Read <em>the sky.</em></h2><p>METARs, TAFs, NOTAMs, and runway winds decoded at a glance.</p></article>
+    <article class="chap R" data-ch="3"><span class="num">04</span><span class="kicker mono">Log</span><h2>Every hour <em>logged.</em></h2><p>Your pilot profile, flight history, and hours kept clean and current.</p></article>
+    <article class="chap L" data-ch="4"><span class="num">05</span><span class="kicker mono">Share</span><h2>Built for <em>the ramp.</em></h2><p>Share flights, airports, and notes with pilots who actually fly.</p></article>
+
+    <!-- floating cards (desktop), opposite each chapter -->
+    <div class="cards R" data-ch="0" aria-hidden="true">
+      <div class="card" data-depth="1" style="top:-190px;right:0;width:270px">
+        <div class="lbl mono"><span><i class="dot"></i>Departure · KAPA</span><span>Right now</span></div>
+        <div class="big">Wind 240° at 5 kt</div>
+        <div class="sub">Visibility 10+ miles · Few clouds</div>
+        <div class="row"><span class="chip ok">VFR · Good</span><span class="chip">1°C / 34°F</span></div>
+      </div>
+      <div class="card" data-depth="1.6" style="top:40px;right:60px">
+        <div class="lbl mono"><span><i class="dot"></i>Active trip</span></div>
+        <div class="big">KAPA → KASE</div>
+      </div>
+    </div>
+    <div class="cards L" data-ch="1" aria-hidden="true">
+      <div class="card" data-depth="1.2" style="top:-170px;left:0">
+        <div class="lbl mono"><span><i class="dot"></i>Edit active trip</span><span>Waypoints</span></div>
+        <div class="big">KLIT → KGVY</div>
+        <div class="row"><span class="chip">Via KLIT</span><span class="chip">Sep 29, 2026</span></div>
+      </div>
+      <div class="card photo" data-depth=".8" style="top:10px;left:70px">
+        <div class="pic"><img src="assets/img/screen-airport.webp" alt="" loading="lazy" style="object-position:center top"></div>
+        <div class="cap"><b>KAPA</b><span>Centennial</span></div>
+      </div>
+    </div>
+    <div class="cards R" data-ch="2" aria-hidden="true">
+      <div class="card" data-depth="1.1" style="top:-200px;right:0">
+        <div class="lbl mono"><span><i class="dot"></i>What to expect later</span></div>
+        <div class="mini">Valid period: wind from 120° at 7 kt,
+visibility &gt; 6 miles, broken clouds
+at 12000 ft.</div>
+      </div>
+      <div class="card photo" data-depth="1.5" style="top:20px;right:40px">
+        <div class="pic"><img src="assets/img/screen-airport.webp" alt="" loading="lazy" style="object-position:center 78%"></div>
+        <div class="cap"><b>17L/35R</b><span>10,001 ft · ASPH</span></div>
+      </div>
+    </div>
+    <div class="cards L" data-ch="3" aria-hidden="true">
+      <div class="card" data-depth="1.2" style="top:-160px;left:0;width:260px">
+        <div class="lbl mono"><span><i class="dot"></i>Pilot profile</span><span>Stats</span></div>
+        <div class="big">Miles · Hours · Airports</div>
+        <div class="row"><span class="chip">Day</span><span class="chip">Week</span><span class="chip">Year</span><span class="chip">All</span></div>
+      </div>
+      <div class="card" data-depth=".9" style="top:60px;left:60px">
+        <div class="lbl mono"><span><i class="dot"></i>Privacy</span></div>
+        <div class="sub" style="margin:0">Keep any flight private, or share it.</div>
+      </div>
+    </div>
+    <div class="cards R" data-ch="4" aria-hidden="true">
+      <div class="card photo" data-depth="1.2" style="top:-210px;right:0;width:230px">
+        <div class="pic" style="height:190px"><img src="assets/img/screen-feed.webp" alt="" loading="lazy" style="object-position:center 45%"></div>
+        <div class="cap"><b>For You</b><span>Community</span></div>
+      </div>
+      <div class="card" data-depth=".9" style="top:70px;right:70px">
+        <div class="lbl mono"><span><i class="dot"></i>Feed</span></div>
+        <div class="row" style="margin:0"><span class="chip">Following</span><span class="chip">For You</span></div>
+      </div>
+    </div>
+
+    <!-- 3D phone -->
+    <div class="phone-wrap" id="phoneWrap">
+      <div class="ground" id="ground"></div>
+      <div class="phone" id="phone">
+        <span class="btn-side l1"></span><span class="btn-side l2"></span><span class="btn-side l3"></span><span class="btn-side r1"></span>
+        <div class="layer back" style="transform:translateZ(-7px)"></div>
+        <div class="layer side" style="transform:translateZ(-6px)"></div>
+        <div class="layer side" style="transform:translateZ(-4.5px)"></div>
+        <div class="layer side" style="transform:translateZ(-3px)"></div>
+        <div class="layer side" style="transform:translateZ(-1.5px)"></div>
+        <div class="layer front">
+          <div class="bezel">
+            <div class="screen" id="screen">
+              <img src="assets/img/screen-dashboard.webp" alt="PilotGuide+ dashboard" width="600" height="1300">
+              <img src="assets/img/screen-trip.webp" alt="PilotGuide+ active trip" width="600" height="1300" loading="lazy">
+              <img src="assets/img/screen-briefing.webp" alt="PilotGuide+ briefing" width="600" height="1300" loading="lazy">
+              <img src="assets/img/screen-profile.webp" alt="PilotGuide+ pilot profile" width="600" height="1300" loading="lazy">
+              <img src="assets/img/screen-feed.webp" alt="PilotGuide+ community feed" width="600" height="1300" loading="lazy">
+              <div class="island"></div>
+              <div class="glare" id="glare"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- mobile chapter panel -->
+    <div class="m-panel" id="mPanel">
+      <div class="m-chap" data-ch="0"><span class="num">01</span><span class="kicker mono">Preflight</span><h2>Preflight, <em>unified.</em></h2><p>Weather, active trips, and recent flights in one calm cockpit view.</p></div>
+      <div class="m-chap" data-ch="1"><span class="num">02</span><span class="kicker mono">Plan</span><h2>Plan <em>the leg.</em></h2><p>Route planning, waypoints, and leg details built for how GA pilots actually prep.</p></div>
+      <div class="m-chap" data-ch="2"><span class="num">03</span><span class="kicker mono">Brief</span><h2>Read <em>the sky.</em></h2><p>METARs, TAFs, NOTAMs, and runway winds decoded at a glance.</p></div>
+      <div class="m-chap" data-ch="3"><span class="num">04</span><span class="kicker mono">Log</span><h2>Every hour <em>logged.</em></h2><p>Your pilot profile, flight history, and hours kept clean and current.</p></div>
+      <div class="m-chap" data-ch="4"><span class="num">05</span><span class="kicker mono">Share</span><h2>Built for <em>the ramp.</em></h2><p>Share flights, airports, and notes with pilots who actually fly.</p></div>
+    </div>
+
+    <nav class="rail" id="rail" aria-label="Chapters">
+      <button data-ch="0" aria-label="Chapter 01"><span class="n">01</span><i class="bar"></i></button>
+      <button data-ch="1" aria-label="Chapter 02"><span class="n">02</span><i class="bar"></i></button>
+      <button data-ch="2" aria-label="Chapter 03"><span class="n">03</span><i class="bar"></i></button>
+      <button data-ch="3" aria-label="Chapter 04"><span class="n">04</span><i class="bar"></i></button>
+      <button data-ch="4" aria-label="Chapter 05"><span class="n">05</span><i class="bar"></i></button>
+    </nav>
+    <div class="stage-meta mono"><span id="metaCh">01 / 05</span><span class="pb"><i id="metaBar"></i></span></div>
+
+    <!-- reduced-motion fallback -->
+    <div class="rm-list">
+      <div class="rm-item"><div class="ph"><img src="assets/img/screen-dashboard.webp" alt="PilotGuide+ dashboard" loading="lazy"></div><div><span class="num">01</span><h2>Preflight, <em>unified.</em></h2><p>Weather, active trips, and recent flights in one calm cockpit view.</p></div></div>
+      <div class="rm-item"><div class="ph"><img src="assets/img/screen-trip.webp" alt="PilotGuide+ active trip" loading="lazy"></div><div><span class="num">02</span><h2>Plan <em>the leg.</em></h2><p>Route planning, waypoints, and leg details built for how GA pilots actually prep.</p></div></div>
+      <div class="rm-item"><div class="ph"><img src="assets/img/screen-briefing.webp" alt="PilotGuide+ briefing" loading="lazy"></div><div><span class="num">03</span><h2>Read <em>the sky.</em></h2><p>METARs, TAFs, NOTAMs, and runway winds decoded at a glance.</p></div></div>
+      <div class="rm-item"><div class="ph"><img src="assets/img/screen-profile.webp" alt="PilotGuide+ pilot profile" loading="lazy"></div><div><span class="num">04</span><h2>Every hour <em>logged.</em></h2><p>Your pilot profile, flight history, and hours kept clean and current.</p></div></div>
+      <div class="rm-item"><div class="ph"><img src="assets/img/screen-feed.webp" alt="PilotGuide+ community feed" loading="lazy"></div><div><span class="num">05</span><h2>Built for <em>the ramp.</em></h2><p>Share flights, airports, and notes with pilots who actually fly.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="close" aria-labelledby="close-h">
+  <span class="eyebrow mono rv">Cleared for departure</span>
+  <h2 id="close-h" class="rv">Ready for <em>takeoff.</em></h2>
+  <p class="rv">PilotGuide+ is available now on the App Store for iPhone and iPad. Plan it, brief it, fly it, share it.</p>
+  <div class="cta rv">
+    <a class="badge" href="https://apps.apple.com/us/app/pilotguide/id6794328164" rel="noopener"><img src="assets/img/app-store-badge.svg" width="168" height="56" alt="Download on the App Store"></a>
+  </div>
+  <div class="links rv">
+    <a href="tools.html">Try the pilot tools →</a>
+    <a href="index.html">Compare with the classic homepage →</a>
+  </div>
+  <p class="note rv">PilotGuide+ is a supplemental planning aid. It is not a substitute for official weather briefings, NOTAMs, charts or pilot judgment. Showcase preview — not the published site.</p>
+</section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Flying Hogs LLC. PilotGuide+ is a product of Flying Hogs LLC.</span>
+  <nav aria-label="Footer"><a href="index.html">Classic draft</a><a href="tools.html">Pilot tools</a><a href="about.html">About</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</footer>
+
+<script src="assets/showcase.js" defer></script>
+</body>
+</html>
